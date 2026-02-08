@@ -1,0 +1,90 @@
+{
+    "sessions": [
+        {
+            "session_id": "val_001",
+            "user_id": "user_042",
+            "rfid": {
+                "bus_id": 42,
+                "timestamp": 0.45,
+                "signal_power": -36.5
+            },
+            "ble": {
+                "beacon_id": 12,
+                "rssi": -59.2,
+                "distance": 2.3,
+                "route_signal": 0.82
+            },
+            "gps": {
+                "latitude": 12.9720,
+                "longitude": 77.5950,
+                "speed": 10.2,
+                "heading": 48.0,
+                "accuracy": 4.8
+            },
+            "imu": [
+                [
+                    0.13,
+                    -0.97,
+                    0.06,
+                    0.02,
+                    -0.01,
+                    0.02
+                ]
+            ],
+            "health": [
+                {
+                    "hr": 75,
+                    "spo2": 97
+                }
+            ],
+            "labels": {
+                "boarding": 0,
+                "stop": 1,
+                "health": 0
+            }
+        },
+        {
+            "session_id": "val_002",
+            "user_id": "user_015",
+            "rfid": {
+                "bus_id": 23,
+                "timestamp": 0.52,
+                "signal_power": -41.0
+            },
+            "ble": {
+                "beacon_id": 15,
+                "rssi": -68.0,
+                "distance": 5.5,
+                "route_signal": 0.55
+            },
+            "gps": {
+                "latitude": 12.9760,
+                "longitude": 77.5885,
+                "speed": 0.0,
+                "heading": 0.0,
+                "accuracy": 3.5
+            },
+            "imu": [
+                [
+                    0.05,
+                    -1.00,
+                    0.01,
+                    0.01,
+                    0.00,
+                    0.01
+                ]
+            ],
+            "health": [
+                {
+                    "hr": 66,
+                    "spo2": 99
+                }
+            ],
+            "labels": {
+                "boarding": 1,
+                "stop": 2,
+                "health": 0
+            }
+        }
+    ]
+}
